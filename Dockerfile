@@ -1,4 +1,4 @@
-FROM docker.io/library/alpine:latest@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM docker.io/library/alpine:edge@sha256:2dea97a48e36f00d50cb2bb9dda99384da355affd1e2041e85dcf20321d9cc83
 
 LABEL org.opencontainers.image.source=https://github.com/rjgraffham/backup-runner
 LABEL org.opencontainers.image.description="rsync.net backup runner (alpine + rsync + ssh)"
